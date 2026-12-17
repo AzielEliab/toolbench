@@ -11,7 +11,7 @@ upload_source_maps = true
 # the live id. Deploy is held (Cap-7 ≠ ICANN, paid sat HELD, Remain-OFF).
 [[kv_namespaces]]
 binding = "DOWNLOADS"
-id = "00000000000000000000000000000000"
+id = "208bb618f5454bcfb7570b7e613990fb"
 
 [assets]
 directory = "./public"
