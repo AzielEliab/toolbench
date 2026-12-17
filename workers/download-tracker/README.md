@@ -10,7 +10,7 @@ Expected route after that deploy: `https://toolbench-download-tracker.vibelock.w
 
 ## Count
 
-KV binding `DOWNLOADS`. Create a new namespace `TOOLBENCH_DOWNLOADS` and replace the placeholder id in `wrangler.toml` before deploy. Do not reuse another product's namespace.
+KV binding `DOWNLOADS`. The id in `wrangler.toml` is the live `TOOLBENCH_DOWNLOADS` namespace (`208bb618f5454bcfb7570b7e613990fb`). Forks that self-host should create their own KV namespace. Do not reuse another product's namespace.
 
 Key layout: `toolbench|owner|repo|branch|fork`.
 
